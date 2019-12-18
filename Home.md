@@ -1,11 +1,11 @@
 Welcome to the JavaSeleniumProject wiki!
-**Project purposes: **
+### Project purposes:
 Test Web funtionality using Java and Selenium framework that will be developed at any station.
-**Project deployment:**
-* **Prerequsits:**
+### Project deployment:
+### Prerequisite:
        1. Java
        2. Eclipse IDE for Java Developers.
-* * **Download and Import**
+### Download and Import
        1. Download the JavaSeleniumProject zip file on your station
        2. Extract ZIP file
        3. Open Eclipse.
